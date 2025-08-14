@@ -1,0 +1,7 @@
+pandas
+openpyxl
+pydantic
+python-dotenv
+numpy
+asyncio
+langchain_openai
